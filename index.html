@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <!-- Font Awesome CDN -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://kit.fontawesome.com/f0c7eebb00.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="stylessheets.css">
+</head>
+
+<header>
+
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="Images/Icons/EduBoardIcon.jpg" alt="site logo" class="site-logo">
+            <h1>EduBoard</h1>
+        </div>
+
+        <nav class="navbar-container">
+            <ul>
+                <li>Home</li>
+                <li>Courses</li>
+                <li>Grades</li>
+                <li>Profile</li>
+                <li>Logout</li>
+
+            </ul>
+            <div class="section-2">
+                <i class="far fa-bell fa-2xl bell-icon" style="color: #ffffff;"></i>
+                <div class="user-info">
+                    <img src="https://res.cloudinary.com/dscqcnjub/image/upload/v1757036731/Student_Image_for_dashboard_ryvytj.jpg" alt="User Icon" class="user-icon">
+                    <span>Welcome,<br>Alinahad</span>
+                </div>
+            </div>
+        </nav>
+
+    </div>
+    <div class="side-bar-section">
+        <div class="dashboard-icon">
+            <img src="https://res.cloudinary.com/dscqcnjub/image/upload/v1757036846/EduBoardIcon_slfopn.jpg" alt="site logo" class="site-logo">
+            <h1>EduBoard</h1>
+        </div>
+        <div class="navitemsmain">
+            <div class="navitems">
+                <i class="fas fa-home option-icon"></i>
+                <p class="navnames">Home</p>
+            </div>
+            <div class="navitems">
+                <i class="fas fa-book" style="color: #ffffff;"></i>
+                <p class="navnames">Courses</p>
+            </div>
+            <div class="navitems navnamesactive">
+                <i class="far fa-star option-icon"></i>
+                <p class="navnames">Grades</p>
+            </div>
+            <div class="navitems">
+                <i class="fas fa-user" style="color: #ffffff;"></i>
+                <p class="navnames">Profile</p>
+            </div>
+            <div class="navitems">
+                <i class="fas fa-cog option-icon"></i>
+                <p class="navnames">Logout</p>
+            </div>
+            <div class="navitems">
+                <i class="fas fa-bell fa-sm" style="color: #ffffff;"></i>
+                <p class="navnames" style="word-break: break-all;">Notifications</p>
+            </div>
+        </div>
+        <div class="profile-container">
+            <img src="Images/Icons/Student Image for dashboard.jpg" class="img2">
+            <p class="profile-name">Alinahad AK</p>
+        </div>
+    </div>
+
+</header>
+<main style=" background-color:#D3DCE8;">
+    <section>
+        <div class="student-details-container">
+
+            <h2>Student-Details</h2>
+            <div class="sdc-sub-container">
+                <div class="student-profile">
+                    <img src="Images/Icons/Student Image for dashboard.jpg" class="student-picture" alt="student-image">
+                    <p>Alinahad</p>
+                </div>
+                <ul>
+                    <li>
+                        <p>Roll.No:</p>
+                        <p style="color:#253061;">34016</p>
+                    </li>
+                    <li>
+                        <p>Email:</p>
+                        <p style="color:#253061;">alinahad0123@gmail.com</p>
+
+                    </li>
+                    <li>
+                        <p>College:</p>
+                        <p style="color:#253061;">ABC college of Engg.</p>
+                    </li>
+                    <li>
+                        <p>Year:</p>
+                        <p style="color:#253061;">3rd</p>
+                    </li>
+                    <li>
+                        <p>Department:</p>
+                        <p style="color:#253061;">C.S</p>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+    <section>
+        <h2>Student Overview</h2>
+        <div class="overview-cards-container">
+            <div class="overview-card">
+                <h3>Grades</h3>
+                <h3 style="color:#DC2626; font-size:22px">A+</h3>
+            </div>
+            <div class="overview-card">
+                <h3>Attendance</h3>
+                <h3 style="color:#16A34A; font-size:22px">92%</h3>
+            </div>
+            <div class="overview-card">
+                <h3>Assignment Due</h3>
+                <h3 style="color:#F59E0B; font-size:22px">3</h3>
+            </div>
+            <div class="overview-card">
+                <h3>Total Credits</h3>
+                <h3 style="color:#2563EB; font-size:22px">56</h3>
+            </div>
+            <div class="overview-card">
+                <h3>Overall Progress</h3>
+                <h3 style="color:#16A34A; font-size:22px">80%</h3>
+            </div>
+        </div>
+    </section>
+    <article>
+        <div class="subject-progress-container">
+            <h3>Total Course (6)📚</h3>
+            <table class="course-table">
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Progress</th>
+                        <th>Overall Score</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color:#9A8695;">DS</p>
+                                <p class="subject">DBMS</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">5 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">30 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter value="60" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">60%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">80%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar">
+                                    <i class="fa-solid fa-spinner" style="color: #e47f21;"></i>
+                                    <p class="in-progress">In Progress</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color:#DFC0BC;">OS</p>
+                                <p class="subject">Operation Sysyte</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">4 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">25 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter value="78" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">78%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">81%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar">
+                                    <i class="fa-solid fa-spinner" style="color: #e47f21;"></i>
+                                    <p class="in-progress">In Progress</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color:#BDBCEC;">CN</p>
+                                <p class="subject">Computer Netwoks</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">6 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">35 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter value="70" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">70%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">74%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar">
+                                    <i class="fa-solid fa-spinner" style="color: #e47f21;"></i>
+                                    <p class="in-progress">In Progress</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color:#F3C0A1;">TC</p>
+                                <p class="subject">Theory of Computation</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">5 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">30 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter value="53" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">53%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">65%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar">
+                                    <i class="fa-solid fa-spinner" style="color: #e47f21;"></i>
+                                    <p class="in-progress">In Progress</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color: B4D4EC;">ML</p>
+                                <p class="subject">Machine Learning</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">4 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">28 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter value="80" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">80%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">75%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar">
+                                    <i class="fa-solid fa-spinner" style="color: #e47f21;"></i>
+                                    <p class="in-progress">In Progress</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="course-name">
+                                <p class="sub-icon" style="background-color:green;">IS</p>
+                                <p class="subject">Information Security</p>
+                            </div>
+                            <div class="lectures-and-chapters">
+                                <div class="Chapters">
+                                    <div class="small-dot"></div>
+                                    <p class="chapter">5 Chapter</p>
+                                </div>
+                                <div class="Lectures">
+                                    <div class="small-dot"></div>
+                                    <p class="lecture">30 Lecture</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="progress">
+                                <meter class="completed-meter" value="100" min="0" max="100"></meter>
+                                <label for="dbmspg" style="color:#706158; font-size:20px; padding-left:20px; font-weight:700; font-family:robboto;">100%</label>
+                            </div>
+                        </td>
+                        <td style="font-family: Roboto;font-size: 20px;color: #1E1E2F;padding-left: 20px;font-weight: 600;">100%</td>
+                        <td>
+                            <div class="status">
+                                <div class="status-bar-last">
+                                    <i class="fa-regular fa-circle" style="color: #32f135;"></i>
+                                    <p class="in-progress">Completed</p>
+                                </div>
+                                <span style="padding-left:40px;">&gt;</span>
+
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </article>
+
+    <section>
+        <div class="pending-assignment">
+            <h2>Upcomming Deadlines⏰</h2>
+            <div class="pending-assignment-sub">
+                <ol>
+                    <li>1. AI Assignemet - Sep 08</li>
+                    <p>5 Days Left</p>
+                </ol>
+                <hr>
+                <ol>
+                    <li>2. DBMS Project - Sep 12</li>
+                    <p>10 Days Left</p>
+                </ol>
+                <hr>
+                <ol>
+                    <li>3. Firewalls Assignment - Sep 13</li>
+                    <p>11 Days Left</p>
+                </ol>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-bottom">
+        <p>© 2025 EduBoard. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</html>
